@@ -49,7 +49,7 @@ I'm a passionate Mechatronics Engineering student with a growing interest in sof
 
 **2023 – 2027**
 
-CGPA: **6.07 / 10**
+
 
 ---
 
@@ -57,7 +57,7 @@ CGPA: **6.07 / 10**
 
 Model College of Arts, Science and Commerce
 
-Percentage: **50.77%**
+
 
 ---
 
@@ -65,7 +65,7 @@ Percentage: **50.77%**
 
 Model English High School
 
-Percentage: **69.49%**
+
 
 ---
 
